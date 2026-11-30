@@ -888,7 +888,7 @@ p {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
+  justify-content: end;
   gap: 1rem;
   margin-bottom: 1.5rem;
   padding-bottom: 0.5rem;
@@ -1816,7 +1816,7 @@ p {
 
 .trek-card-content {
   display: flex;
-  /* flex: 1; */
+  flex: 1;
   flex-direction: column;
   padding: 1.5rem;
 }
@@ -2351,6 +2351,7 @@ p {
   display: flex;
   gap: 0.5rem;
   justify-content: center;
+  margin-top: auto;
 }
 .trek-card-content-group-2 {
   display: flex;
