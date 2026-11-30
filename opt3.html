@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Full-Width CenterMode Slick Slider</title>
 
-    <!-- Google Fonts for clean typography -->
+    
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -13,7 +13,7 @@
       rel="stylesheet"
     />
 
-    <!-- Slick Slider CSS & Theme CSS -->
+    
     <link
       rel="stylesheet"
       type="text/css"
@@ -26,9 +26,7 @@
     />
 
     <style>
-      /* ==========================================================================
-       1. Base & Theme Variables
-       ========================================================================== */
+      
       :root {
         --bg-page: #0f172a;
         --text-primary: #f8fafc;
@@ -61,9 +59,7 @@
         overflow-x: hidden;
       }
 
-      /* ==========================================================================
-       2. Section & Header Layout
-       ========================================================================== */
+      
       .showcase-header {
         text-align: center;
         padding: 0 20px;
@@ -84,7 +80,7 @@
         margin: 0 auto;
       }
 
-      /* Outer wrapper prevents horizontal scrollbars from peeking slides */
+      
       .fullwidth-slider-wrapper {
         width: 100%;
         overflow: hidden;
@@ -92,21 +88,19 @@
         position: relative;
       }
 
-      /* ==========================================================================
-       3. Slick Slider CenterMode Overrides
-       ========================================================================== */
-      /* Allow adjacent slides to peek outside the main track container */
+      
+      
       .center-mode-slider .slick-list {
         overflow: visible;
       }
 
-      /* Slide wrapper handles spacing so Slick's width math remains accurate */
+      
       .slide-item {
         padding: 0 10px;
         outline: none;
       }
 
-      /* Inactive / Side Slide State */
+      
       .slide-card {
         position: relative;
         height: 360px;
@@ -130,8 +124,7 @@
         filter: brightness(0.95);
       }
 
-      /* Active Center Slide State
-       Note: Targeting both .slick-center and .slick-current prevents flicker on infinite clone transitions */
+      
       .slick-center .slide-card,
       .slick-current .slide-card {
         transform: scale(1.04);
@@ -141,7 +134,7 @@
         z-index: 5;
       }
 
-      /* Inactive / Side Slide State */
+      
       .slide-card {
         position: relative;
         height: 420px;
@@ -159,8 +152,7 @@
           box-shadow var(--transition-speed) ease;
       }
 
-      /* Active Center Slide State
-       Note: Targeting both .slick-center and .slick-current prevents flicker on infinite clone transitions */
+      
       .slick-center .slide-card,
       .slick-current .slide-card {
         transform: scale(1);
@@ -169,9 +161,7 @@
         box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.75);
       }
 
-      /* ==========================================================================
-       4. Slide Card Content Styling
-       ========================================================================== */
+      
       .slide-card img {
         width: 100%;
         height: 100%;
@@ -204,7 +194,7 @@
           transform 0.4s ease 0.1s;
       }
 
-      /* Reveal caption smoothly only on the centered slide */
+      
       .slick-center .slide-overlay,
       .slick-current .slide-overlay {
         opacity: 1;
@@ -243,7 +233,7 @@
         overflow: hidden;
       }
 
-      /* Expand badge icon on hover */
+      
       .expand-badge {
         position: absolute;
         top: 14px;
@@ -292,7 +282,7 @@
         color: #ffffff;
       }
 
-      /* Dots styling */
+      
       .center-mode-slider .slick-dots {
         bottom: -36px;
       }
@@ -311,9 +301,7 @@
         transform: scale(1.35);
       }
 
-      /* ==========================================================================
-       6. Lightbox Modal for Full-Size Image Preview
-       ========================================================================== */
+      
       .lightbox-modal {
         position: fixed;
         inset: 0;
@@ -416,9 +404,7 @@
         transform: scale(1.08);
       }
 
-      /* ==========================================================================
-       7. Responsive Adjustments
-       ========================================================================== */
+      
       @media (max-width: 768px) {
         .slide-card {
           height: 320px;
@@ -441,7 +427,7 @@
   <body>
     <section class="fullwidth-slider-wrapper">
       <div class="center-mode-slider" id="heroCenterSlider">
-        <!-- Slide 1 -->
+        
         <div class="slide-item">
           <div
             class="slide-card"
@@ -479,7 +465,7 @@
           </div>
         </div>
 
-        <!-- Slide 2 -->
+        
         <div class="slide-item">
           <div
             class="slide-card"
@@ -517,7 +503,7 @@
           </div>
         </div>
 
-        <!-- Slide 3 -->
+        
         <div class="slide-item">
           <div
             class="slide-card"
@@ -554,7 +540,7 @@
           </div>
         </div>
 
-        <!-- Slide 4 -->
+        
         <div class="slide-item">
           <div
             class="slide-card"
@@ -592,7 +578,7 @@
           </div>
         </div>
 
-        <!-- Slide 5 -->
+        
         <div class="slide-item">
           <div
             class="slide-card"
@@ -630,7 +616,7 @@
           </div>
         </div>
 
-        <!-- Slide 6 (Added so 5-slide infinite wrap has smooth buffer) -->
+        
         <div class="slide-item">
           <div
             class="slide-card"
@@ -668,7 +654,7 @@
           </div>
         </div>
 
-        <!-- Slide 7 -->
+        
         <div class="slide-item">
           <div
             class="slide-card"
@@ -708,7 +694,7 @@
       </div>
     </section>
 
-    <!-- Full-Screen Image Lightbox Modal -->
+    
     <div
       class="lightbox-modal"
       id="imageLightbox"
@@ -733,7 +719,7 @@
       </div>
     </div>
 
-    <!-- jQuery & Slick Slider JS -->
+    
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script
       type="text/javascript"
@@ -749,7 +735,7 @@
           const $lightboxTitle = $("#lightboxTitle");
           const $lightboxDesc = $("#lightboxDesc");
 
-          // Track drag state so dragging the carousel doesn't accidentally trigger the lightbox
+          
           let isDragging = false;
 
           $slider.on("beforeChange", function () {
@@ -764,7 +750,7 @@
 
           $slider.slick({
             centerMode: true,
-            centerPadding: "60px", // Peeking edges around the 5 centered slides
+            centerPadding: "60px", 
             slidesToShow: 3,
             slidesToScroll: 1,
             infinite: true,
@@ -802,7 +788,7 @@
             ],
           });
 
-          // Open full-size image modal on slide click
+          
           $slider.on("click", ".slide-card", function () {
             if (isDragging) return;
 
@@ -820,7 +806,7 @@
             $slider.slick("slickPause");
           });
 
-          // Close modal helper
+          
           function closeLightbox() {
             $lightbox.removeClass("is-open").attr("aria-hidden", "true");
             $slider.slick("slickPlay");
@@ -829,7 +815,7 @@
             }, 300);
           }
 
-          // Close on X button, backdrop click, or Escape key
+          
           $("#lightboxClose").on("click", closeLightbox);
 
           $lightbox.on("click", function (e) {

@@ -1,0 +1,743 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trekking and Adventure Tours in Ladakh</title>
+    <meta
+      content="Experience Ladakh with Dream Ladakh. Trek Chadar, spot Snow Leopards, and explore the Himalayas with expert guides for an unforgettable adventure."
+      name="description"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+    <link href="css/custom.css" rel="stylesheet" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+
+    <style>
+      body {
+        height: 100vh;
+        width: 100vw;
+        margin: 0;
+        background-color: #eeeeeef2;
+      }
+    </style>
+  </head>
+  <body>
+    <header
+      id="main-header"
+      class="main-header"
+      style="
+        z-index: 100;
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        width: 100%;
+      "
+    >
+      <div class="container-fluid site-header-layout">
+        <div class="site-header-logo">
+          <img src="images/logo.png" width="250" />
+        </div>
+
+        <nav class="desktop-nav">
+          <ul class="site-header-nav-list">
+            <li>
+              <a href="#" class="site-header-nav-link-active">Home</a>
+            </li>
+
+            <li class="dropdown">
+              <a
+                class="dropdown-toggle site-header-nav-link-dropdown"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Trekking In Ladakh
+              </a>
+              <ul class="dropdown-menu bs-dropdown-menu">
+                <li>
+                  <a class="bs-dropdown-item" href="#">Trekking</a>
+                </li>
+                <li>
+                  <a class="bs-dropdown-item" href="#">Chadar Trek</a>
+                </li>
+                <li>
+                  <a class="bs-dropdown-item" href="#">Snowleopard Trek</a>
+                </li>
+                <li>
+                  <a class="bs-dropdown-item" href="#">Homestay Trek</a>
+                </li>
+                <li>
+                  <a class="bs-dropdown-item" href="#">Family Trek</a>
+                </li>
+              </ul>
+            </li>
+
+            <li class="dropdown">
+              <a
+                class="dropdown-toggle site-header-nav-link-dropdown"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Other Adventures
+              </a>
+              <ul class="dropdown-menu bs-dropdown-menu">
+                <li>
+                  <a class="bs-dropdown-item" href="#">Mountain Climbing</a>
+                </li>
+                <li>
+                  <a class="bs-dropdown-item" href="#">Rafting</a>
+                </li>
+                <li>
+                  <a class="bs-dropdown-item" href="#">Mountain Biking</a>
+                </li>
+                <li>
+                  <a class="bs-dropdown-item" href="#">Extreme Adventure</a>
+                </li>
+                <li>
+                  <a class="bs-dropdown-item" href="#">Jeep Safari</a>
+                </li>
+              </ul>
+            </li>
+
+            <li>
+              <a href="#" class="site-header-nav-link">Snowleopard</a>
+            </li>
+
+            <li class="dropdown">
+              <a
+                class="dropdown-toggle site-header-nav-link-dropdown"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Fixed Departures
+              </a>
+              <ul class="dropdown-menu bs-dropdown-menu">
+                <li>
+                  <a class="bs-dropdown-item" href="#">Snowleopard Trek</a>
+                </li>
+                <li>
+                  <a class="bs-dropdown-item" href="#">Summer Trek</a>
+                </li>
+              </ul>
+            </li>
+
+            <li class="dropdown">
+              <a
+                class="dropdown-toggle site-header-nav-link-dropdown"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Explore More
+              </a>
+              <ul class="dropdown-menu bs-dropdown-menu">
+                <li>
+                  <a class="bs-dropdown-item" href="#" target="_blank">Blogs</a>
+                </li>
+                <li>
+                  <a class="bs-dropdown-item" href="#">Ladakh Info</a>
+                </li>
+                <li>
+                  <a class="bs-dropdown-item" href="#">Client Reviews</a>
+                </li>
+                <li>
+                  <a class="bs-dropdown-item" href="#">Useful Question</a>
+                </li>
+                <li>
+                  <a class="bs-dropdown-item" href="#">Fest Calender</a>
+                </li>
+                <li>
+                  <a class="bs-dropdown-item" href="#">Photo Gallery</a>
+                </li>
+              </ul>
+            </li>
+
+            <li>
+              <a href="#" class="site-header-nav-link">About</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div>
+          <a href="#" class="btn btn-primary site-header-contact-action">
+            Contact
+          </a>
+
+          <button
+            id="mobile-menu-btn"
+            class="mobile-nav-toggle mobile-nav-toggle-button site-button-outline"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mobileNavDrawer"
+            aria-expanded="false"
+            aria-controls="mobileNavDrawer"
+          >
+            <i class="fa-solid fa-bars" id="menu-icon-open"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="collapse mobile-nav-drawer" id="mobileNavDrawer">
+      <div class="mobile-nav-drawer-header">
+        <span class="uppercase mobile-nav-label">
+          <img
+            src="images/logo-dark.png"
+            width="250"
+            class="normal white-logo"
+            alt="logo"
+        /></span>
+        <button
+          type="button"
+          class="mobile-nav-button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mobileNavDrawer"
+        ></button>
+      </div>
+
+      <div class="mobile-nav-accordion" id="mobileNavAccordion">
+        <div class="mobile-nav-link-row">
+          <a href="#" class="mobile-nav-link">Home</a>
+        </div>
+
+        <div class="mobile-nav-accordion-item">
+          <div class="mobile-nav-accordion-heading">
+            <button
+              class="collapsed mobile-nav-accordion-toggle"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#accOne"
+            >
+              Trekking In Ladakh
+            </button>
+          </div>
+          <div
+            id="accOne"
+            class="collapse"
+            data-bs-parent="#mobileNavAccordion"
+          >
+            <div class="mobile-nav-accordion-links">
+              <a href="#" class="">Trekking</a>
+              <a href="#" class="">Chadar Trek</a>
+              <a href="#" class="">Snowleopard Trek</a>
+              <a href="#" class="">Homestay Trek</a>
+              <a href="#" class="">Family Trek</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="mobile-nav-accordion-item">
+          <div class="mobile-nav-accordion-heading">
+            <button
+              class="collapsed mobile-nav-accordion-toggle"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#accTwo"
+            >
+              Other Adventures
+            </button>
+          </div>
+          <div
+            id="accTwo"
+            class="collapse"
+            data-bs-parent="#mobileNavAccordion"
+          >
+            <div class="mobile-nav-accordion-links">
+              <a href="#" class="">Mountain Climbing</a>
+              <a href="#" class="">Rafting</a>
+              <a href="#" class="">Mountain Biking</a>
+              <a href="#" class="">Extreme Adventure</a>
+              <a href="#" class="">Jeep Safari</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="mobile-nav-link-row">
+          <a href="#" class="mobile-nav-secondary-link">Snowleopard</a>
+        </div>
+
+        <div class="mobile-nav-accordion-item">
+          <div class="mobile-nav-accordion-heading">
+            <button
+              class="collapsed mobile-nav-accordion-toggle"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#accThree"
+            >
+              Fixed Departures
+            </button>
+          </div>
+          <div
+            id="accThree"
+            class="collapse"
+            data-bs-parent="#mobileNavAccordion"
+          >
+            <div class="mobile-nav-accordion-links">
+              <a href="#" class="">Snowleopard Trek</a>
+              <a href="#" class="">Summer Trek</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="mobile-nav-accordion-item">
+          <div class="mobile-nav-accordion-heading">
+            <button
+              class="collapsed mobile-nav-accordion-toggle"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#accFour"
+            >
+              Explore More
+            </button>
+          </div>
+          <div
+            id="accFour"
+            class="collapse"
+            data-bs-parent="#mobileNavAccordion"
+          >
+            <div class="mobile-nav-accordion-links">
+              <a href="#" target="_blank" class="">Blogs</a>
+              <a href="#" class="">Ladakh Info</a>
+              <a href="#" class="">Client Reviews</a>
+              <a href="#" class="">Useful Question</a>
+              <a href="#" class="">Fest Calender</a>
+              <a href="#" class="">Photo Gallery</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="mobile-nav-link-row">
+          <a href="#" class="mobile-nav-secondary-link">About</a>
+        </div>
+        <div class="mobile-nav-contact-row">
+          <a href="#" class="mobile-nav-secondary-link">Contact</a>
+        </div>
+      </div>
+    </div>
+    <main
+      id="slideshow-container"
+      class="position-relative w-100 h-100 overflow-hidden"
+    >
+      <div id="slides-wrapper" class="position-relative w-100 h-100"></div>
+
+      <div
+        class="overlay-gradient-vertical position-absolute top-0 start-0 end-0 bottom-0"
+      ></div>
+      <div
+        class="overlay-gradient-radial position-absolute top-0 start-0 end-0 bottom-0"
+      ></div>
+
+      <header
+        class="position-absolute top-0 start-0 end-0 z-3 d-flex align-items-center justify-content-between px-4 py-3 px-md-5 py-md-4"
+        style="z-index: 30"
+      >
+        <div class="d-flex align-items-center gap-3" style="opacity: 0">
+          <div
+            class="brand-emblem rounded-circle d-flex align-items-center justify-content-center"
+          >
+            <span class="text-gold-400 fs-5 fw-semibold">L</span>
+          </div>
+          <div>
+            <h1 class="brand-title fw-semibold text-white text-uppercase mb-0">
+              Lumière
+            </h1>
+            <p class="brand-subtitle text-uppercase mb-0 d-none d-sm-block">
+              Private Collection
+            </p>
+          </div>
+        </div>
+        <!-- <div class="d-flex align-items-center gap-2 gap-md-3">  -->
+        <div class="d-none align-items-center gap-2 gap-md-3">
+          <div class="glass-counter fs-5 px-3 py-1 rounded-pill text-light">
+            <span id="current-index" class="text-gold-400 fw-semibold">01</span>
+            <span class="text-secondary mx-1">/</span>
+            <span id="total-slides" class="text-secondary fs-6">25</span>
+          </div>
+
+          <button
+            id="autoplay-btn"
+            aria-label="Toggle Autoplay"
+            class="btn glass-icon-btn rounded-circle d-flex align-items-center justify-content-center p-0"
+          >
+            <i id="autoplay-icon" class="fa-solid fa-pause"></i>
+          </button>
+
+          <button
+            id="fullscreen-btn"
+            aria-label="Toggle Fullscreen"
+            class="btn glass-icon-btn rounded-circle d-none d-sm-flex align-items-center justify-content-center p-0"
+          >
+            <i id="fullscreen-icon" class="fa-solid fa-expand"></i>
+          </button>
+        </div>
+      </header>
+
+      <button
+        id="prev-btn"
+        aria-label="Previous Slide"
+        class="btn nav-arrow-btn rounded-circle position-absolute top-50 start-0 translate-middle-y ms-3 ms-md-5 d-flex align-items-center justify-content-center p-0"
+      >
+        <i class="fa-solid fa-angle-left"></i>
+      </button>
+
+      <button
+        id="next-btn"
+        aria-label="Next Slide"
+        class="btn nav-arrow-btn rounded-circle position-absolute top-50 end-0 translate-middle-y me-3 me-md-5 d-flex align-items-center justify-content-center p-0"
+      >
+        <i class="fa-solid fa-angle-right"></i>
+      </button>
+
+      <footer
+        class="position-absolute bottom-0 start-0 end-0 px-4 pb-4 pt-5 px-md-5 pb-md-5 d-flex flex-column flex-lg-row align-items-lg-end justify-content-between gap-4"
+        style="z-index: 30"
+      >
+        <div id="caption-container" class="caption-box caption-visible">
+          <div class="d-flex align-items-center gap-3 mb-2">
+            <span class="location-line d-inline-block"></span>
+            <span
+              id="slide-location"
+              class="location-label text-uppercase text-gold-400 fw-medium"
+              >Lake Como, Italy</span
+            >
+          </div>
+          <h2 id="slide-title" class="slide-heading mb-2 mb-md-3">
+            Villa Balbiano Sanctuary
+          </h2>
+          <p id="slide-desc" class="slide-description small mb-0">
+            Sixteenth-century Italian grandeur overlooking the tranquil waters
+            of Lake Como, framed by manicured cypress gardens and timeless
+            neoclassical marble.
+          </p>
+        </div>
+
+        <div
+          class="d-flex flex-column align-items-start align-items-lg-end gap-3"
+          style="overflow: hidden"
+        >
+          <div class="d-flex align-items-center gap-2">
+            <button
+              id="dock-prev-btn"
+              aria-label="Previous Image"
+              class="btn dock-pill-btn rounded-pill px-3 py-1 d-flex align-items-center gap-2 text-uppercase"
+            >
+              <i class="fa-solid fa-angle-left"></i>
+              <span>Prev</span>
+            </button>
+            <button
+              id="dock-next-btn"
+              aria-label="Next Image"
+              class="btn dock-pill-btn rounded-pill px-3 py-1 d-flex align-items-center gap-2 text-uppercase"
+            >
+              <span>Next</span>
+              <i class="fa-solid fa-angle-right"></i>
+            </button>
+          </div>
+          <div
+            id="thumbnails-container"
+            class="thumbnails-strip d-flex align-items-center gap-2 pb-1 overflow-x-auto"
+          ></div>
+        </div>
+      </footer>
+
+      <div class="progress-track position-absolute bottom-0 start-0 end-0">
+        <div id="progress-bar" class="progress-fill"></div>
+      </div>
+
+      <div
+        id="toast-msg"
+        class="luxury-toast position-absolute start-50 translate-middle-x px-3 py-2 rounded-pill"
+        role="status"
+        aria-live="polite"
+      ></div>
+    </main>
+    <footer class="container px-3">
+      <div class="container footer-content-panel site-footer m-0">
+        <!-- Top Footer Content Grid -->
+        <div class="row footer-card-grid">
+          <!-- Column 1: About Us & Brand -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="footer-content-group">
+              <div class="footer-content-group-2">
+                <img
+                  src="images/logo-dark.png"
+                  width="250"
+                  class="normal white-logo"
+                  alt="logo"
+                />
+              </div>
+            </div>
+            <p class="footer-about-copy">
+              The management of Dreamland Trek &amp; Tour is a mix of youth and
+              expertise. Since 1994, a group of native Ladakhis located in the
+              center of Leh has organized adventure activities around Ladakh,
+              Zanskar, and Changthang
+            </p>
+          </div>
+
+          <!-- Column 2: Quick Links -->
+          <div class="col-6 col-md-3 col-lg-2">
+            <h6 class="tracking-wider footer-title">Quick Links</h6>
+            <ul class="footer-list">
+              <li>
+                <a href="#" class="hover-warning transition-all footer-link"
+                  ><i
+                    aria-hidden="true"
+                    class="fa-solid fa-chevron-right site-icon-12 site-icon-accent"
+                  ></i>
+                  Home</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover-warning transition-all footer-link"
+                  ><i
+                    aria-hidden="true"
+                    class="fa-solid fa-chevron-right site-icon-12 site-icon-accent"
+                  ></i>
+                  About</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover-warning transition-all footer-link"
+                  ><i
+                    aria-hidden="true"
+                    class="fa-solid fa-chevron-right site-icon-12 site-icon-accent"
+                  ></i>
+                  Trekking</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover-warning transition-all footer-link"
+                  ><i
+                    aria-hidden="true"
+                    class="fa-solid fa-chevron-right site-icon-12 site-icon-accent"
+                  ></i>
+                  Chadar Trek</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover-warning transition-all footer-link"
+                  ><i
+                    aria-hidden="true"
+                    class="fa-solid fa-chevron-right site-icon-12 site-icon-accent"
+                  ></i>
+                  Snow Leopard Trek</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover-warning transition-all footer-link"
+                  ><i
+                    aria-hidden="true"
+                    class="fa-solid fa-chevron-right site-icon-12 site-icon-accent"
+                  ></i>
+                  Homestay Ladakh</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover-warning transition-all footer-link"
+                  ><i
+                    aria-hidden="true"
+                    class="fa-solid fa-chevron-right site-icon-12 site-icon-accent"
+                  ></i>
+                  Package Tour</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Column 3: Adventures & Expeditions -->
+          <div class="col-6 col-md-3 col-lg-2">
+            <h6 class="tracking-wider footer-title">Useful Links</h6>
+            <ul class="footer-list">
+              <li>
+                <a href="#" class="hover-warning transition-all footer-link"
+                  ><i
+                    aria-hidden="true"
+                    class="fa-solid fa-chevron-right site-icon-12 site-icon-accent"
+                  ></i>
+                  Ladakh Info</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover-warning transition-all footer-link"
+                  ><i
+                    aria-hidden="true"
+                    class="fa-solid fa-chevron-right site-icon-12 site-icon-accent"
+                  ></i>
+                  Useful Question</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover-warning transition-all footer-link"
+                  ><i
+                    aria-hidden="true"
+                    class="fa-solid fa-chevron-right site-icon-12 site-icon-accent"
+                  ></i>
+                  Photo Gallery</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover-warning transition-all footer-link"
+                  ><i
+                    aria-hidden="true"
+                    class="fa-solid fa-chevron-right site-icon-12 site-icon-accent"
+                  ></i>
+                  site map</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Column 4: Useful Info -->
+          <div class="col-6 col-md-3 col-lg-2">
+            <h6 class="tracking-wider footer-title">Useful Links</h6>
+            <ul class="footer-list">
+              <li>
+                <a href="#" class="hover-warning transition-all footer-link"
+                  ><i
+                    aria-hidden="true"
+                    class="fa-solid fa-chevron-right site-icon-12 site-icon-accent"
+                  ></i>
+                  Family Trek</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover-warning transition-all footer-link"
+                  ><i
+                    aria-hidden="true"
+                    class="fa-solid fa-chevron-right site-icon-12 site-icon-accent"
+                  ></i>
+                  Rafting</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover-warning transition-all footer-link"
+                  ><i
+                    aria-hidden="true"
+                    class="fa-solid fa-chevron-right site-icon-12 site-icon-accent"
+                  ></i>
+                  Wildlife</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover-warning transition-all footer-link"
+                  ><i
+                    aria-hidden="true"
+                    class="fa-solid fa-chevron-right site-icon-12 site-icon-accent"
+                  ></i>
+                  Fest Calender</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Column 5: Contact Information -->
+          <div class="col-12 col-md-6 col-lg-3">
+            <h6 class="tracking-wider footer-title">Contact Us</h6>
+            <div class="footer-content-group-3">
+              <div class="footer-content-group-4">
+                <i aria-hidden="true" class="fa-solid fa-phone footer-icon"></i>
+                <span>
+                  <a href="#" class="footer-contact-link">+91 9622149625</a>
+                  /
+                  <a href="#" class="footer-contact-link">+91 9419178197</a>
+                </span>
+              </div>
+              <div class="footer-content-group-4">
+                <i
+                  aria-hidden="true"
+                  class="fa-solid fa-envelope footer-icon-2"
+                ></i>
+                <a href="#" class="footer-contact-link"
+                  >dreamladakh@gmail.com</a
+                >
+              </div>
+              <div class="footer-content-group-4">
+                <i
+                  aria-hidden="true"
+                  class="fa-solid fa-clock footer-icon-3"
+                ></i>
+                <div>
+                  <div>Mon - Sat: <strong>8:00 am to 9:00 pm</strong></div>
+                  <div>Saturday: <strong>9:00 am to 12:00 pm</strong></div>
+                </div>
+              </div>
+              <div class="footer-content-group-4">
+                <i
+                  aria-hidden="true"
+                  class="fa-solid fa-location-dot footer-icon-4"
+                ></i>
+                <span
+                  >Fort Road, Leh - 194101 (Ladakh) Union Territory of Ladakh,
+                  India.</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Copyright & Social Bar -->
+        <div class="footer-content-group-5">
+          <p class="footer-copyright">
+            Copyright © 1994 - 2026 <strong>Dreamland Trek and Tour</strong>.
+            All Rights Reserved.
+          </p>
+
+          <!-- Social Icons -->
+          <div class="footer-content-group-2">
+            <a
+              href="#"
+              class="footer-action site-button-outline"
+              aria-label="Facebook"
+            >
+              <i
+                aria-hidden="true"
+                class="fa-brands fa-facebook-f site-icon-16"
+              ></i>
+            </a>
+            <a
+              href="#"
+              class="footer-action site-button-outline"
+              aria-label="Instagram"
+            >
+              <i
+                aria-hidden="true"
+                class="fa-brands fa-instagram site-icon-16"
+              ></i>
+            </a>
+            <a
+              href="#"
+              class="footer-action site-button-outline"
+              aria-label="YouTube"
+            >
+              <i
+                aria-hidden="true"
+                class="fa-brands fa-youtube site-icon-16"
+              ></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/slick.min.js"></script>
+    <script src="js/gallery.js"></script>
+  </body>
+</html>
