@@ -72,6 +72,7 @@ let slideElements = [];
 
 // Build Slider Elements
 function initSlider() {
+  if (!sliderContainer) return;
   sliderContainer.innerHTML = "";
   slideBackgrounds.forEach((backgroundClass, index) => {
     const div = document.createElement("div");
@@ -89,8 +90,10 @@ function nextSlide() {
 }
 
 // Start Slider loop (Change slide every 5 seconds)
-initSlider();
-setInterval(nextSlide, 5000);
+if (sliderContainer) {
+  initSlider();
+  setInterval(nextSlide, 5000);
+}
 
 // UI Toggle Functionality (Header & Hero Card Hide/Reveal)
 const uiToggleBtn = document.getElementById("ui-toggle-btn");
@@ -98,50 +101,55 @@ const mainHeader = document.getElementById("main-header");
 const iconUp = document.getElementById("toggle-icon-up");
 const iconDown = document.getElementById("toggle-icon-down");
 const uiToggleTooltip = document.querySelector(".ui-toggle-tooltip");
+const heroCardContainer = document.getElementById("hero-card-container");
 const uiToggleExpandText =
   "Click here to view full display of the background Images";
 
 let isUiHidden = false;
 
-uiToggleBtn.addEventListener("click", () => {
-  isUiHidden = !isUiHidden;
-  const toggleText = isUiHidden ? "Back" : uiToggleExpandText;
-  uiToggleTooltip.textContent = toggleText;
-  uiToggleBtn.setAttribute("aria-label", toggleText);
+if (uiToggleBtn) {
+  uiToggleBtn.addEventListener("click", () => {
+    isUiHidden = !isUiHidden;
+    const toggleText = isUiHidden ? "Back" : uiToggleExpandText;
+    if (uiToggleTooltip) uiToggleTooltip.textContent = toggleText;
+    uiToggleBtn.setAttribute("aria-label", toggleText);
 
-  if (isUiHidden) {
-    mainHeader.classList.add("header-hidden");
-    heroCardContainer.classList.add("hero-hidden");
-    if (iconUp && iconDown) {
-      iconUp.classList.replace(
-        "ui-toggle-icon-visible",
-        "ui-toggle-icon-hidden",
-      );
-      iconDown.classList.replace(
-        "ui-toggle-icon-hidden",
-        "ui-toggle-icon-visible",
-      );
+    if (isUiHidden) {
+      if (mainHeader) mainHeader.classList.add("header-hidden");
+      if (heroCardContainer) heroCardContainer.classList.add("hero-hidden");
+      if (iconUp && iconDown) {
+        iconUp.classList.replace(
+          "ui-toggle-icon-visible",
+          "ui-toggle-icon-hidden",
+        );
+        iconDown.classList.replace(
+          "ui-toggle-icon-hidden",
+          "ui-toggle-icon-visible",
+        );
+      }
+    } else {
+      if (mainHeader) mainHeader.classList.remove("header-hidden");
+      if (heroCardContainer)
+        heroCardContainer.classList.remove("hero-hidden");
+      if (iconUp && iconDown) {
+        iconUp.classList.replace(
+          "ui-toggle-icon-hidden",
+          "ui-toggle-icon-visible",
+        );
+        iconDown.classList.replace(
+          "ui-toggle-icon-visible",
+          "ui-toggle-icon-hidden",
+        );
+      }
     }
-  } else {
-    mainHeader.classList.remove("header-hidden");
-    heroCardContainer.classList.remove("hero-hidden");
-    if (iconUp && iconDown) {
-      iconUp.classList.replace(
-        "ui-toggle-icon-hidden",
-        "ui-toggle-icon-visible",
-      );
-      iconDown.classList.replace(
-        "ui-toggle-icon-visible",
-        "ui-toggle-icon-hidden",
-      );
-    }
-  }
-});
+  });
+}
 
 const backToTopButton = document.getElementById("back-to-top");
 const backToTopScrollThreshold = 300;
 
 function updateBackToTopVisibility() {
+  if (!backToTopButton) return;
   backToTopButton.classList.toggle(
     "is-visible",
     window.scrollY > backToTopScrollThreshold,
@@ -153,11 +161,13 @@ window.addEventListener("scroll", updateBackToTopVisibility, {
 });
 updateBackToTopVisibility();
 
-backToTopButton.addEventListener("click", () => {
-  window.scrollTo({
-    top: 0,
-    behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
-      ? "auto"
-      : "smooth",
+if (backToTopButton) {
+  backToTopButton.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
+      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
+        ? "auto"
+        : "smooth",
+    });
   });
-});
+}
