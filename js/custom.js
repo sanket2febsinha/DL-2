@@ -101,7 +101,7 @@ const mainHeader = document.getElementById("main-header");
 const iconUp = document.getElementById("toggle-icon-up");
 const iconDown = document.getElementById("toggle-icon-down");
 const uiToggleTooltip = document.querySelector(".ui-toggle-tooltip");
-const heroCardContainer = document.getElementById("hero-card-container");
+const heroSection = document.getElementById("hero-card-container");
 const uiToggleExpandText =
   "Click here to view full display of the background Images";
 
@@ -116,7 +116,7 @@ if (uiToggleBtn) {
 
     if (isUiHidden) {
       if (mainHeader) mainHeader.classList.add("header-hidden");
-      if (heroCardContainer) heroCardContainer.classList.add("hero-hidden");
+      if (heroSection) heroSection.classList.add("hero-hidden");
       if (iconUp && iconDown) {
         iconUp.classList.replace(
           "ui-toggle-icon-visible",
@@ -129,8 +129,8 @@ if (uiToggleBtn) {
       }
     } else {
       if (mainHeader) mainHeader.classList.remove("header-hidden");
-      if (heroCardContainer)
-        heroCardContainer.classList.remove("hero-hidden");
+      if (heroSection)
+        heroSection.classList.remove("hero-hidden");
       if (iconUp && iconDown) {
         iconUp.classList.replace(
           "ui-toggle-icon-hidden",
