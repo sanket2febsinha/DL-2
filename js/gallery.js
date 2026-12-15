@@ -1,46 +1,46 @@
 const slidesData = [
   {
     id: 1,
-    location: "Lake Como, Italy",
-    title: "Villa Balbiano Sanctuary",
+    location: "Ladakh, India",
+    title: "Himalayan landscape in Ladakh",
     description:
-      "Sixteenth-century Italian grandeur overlooking the tranquil waters of Lake Como, framed by manicured cypress gardens and timeless neoclassical marble.",
+      "A panoramic view of Ladakh's high-altitude Himalayan landscape.",
     image: "images/hero1.jpg",
     fallback: "images/hero1.jpg",
   },
   {
     id: 2,
-    location: "Amangiri, Utah",
-    title: "Desert Monolith Pavilion",
+    location: "Markha Valley, Ladakh",
+    title: "Markha Valley mountain trail",
     description:
-      "Minimalist concrete and natural stone architecture seamlessly carved into the ancient crimson canyons of the American Southwest.",
+      "Mountain scenery along a trekking route in Ladakh's Markha Valley.",
     image: "images/hero2.jpg",
     fallback: "images/hero2.jpg",
   },
   {
     id: 3,
-    location: "Santorini, Greece",
-    title: "Caldera Infinity Horizon",
+    location: "Zanskar, Ladakh",
+    title: "Frozen Zanskar River",
     description:
-      "Sculpted whitewashed terraces suspended high above the Aegean Sea, where golden hour light melts into private cliffside waters.",
+      "The frozen Zanskar River and snow-covered Himalayan landscape.",
     image: "images/hero3.jpg",
     fallback: "images/hero3.jpg",
   },
   {
     id: 4,
-    location: "Zermatt, Switzerland",
-    title: "Alpine Timber & Glass Chalet",
+    location: "Hemis, Ladakh",
+    title: "Hemis monastery in Ladakh",
     description:
-      "Warm reclaimed larch wood meets floor-to-ceiling panoramic glass, offering unobstructed views of snow-dusted Matterhorn peaks.",
+      "A Himalayan monastery set amid the rugged mountains near Hemis.",
     image: "images/hero4.jpg",
     fallback: "images/hero4.jpg",
   },
   {
     id: 5,
-    location: "Kyoto, Japan",
-    title: "Arashiyama Zen Courtyard",
+    location: "Tsomoriri, Ladakh",
+    title: "Tsomoriri Lake in Ladakh",
     description:
-      "Serene cedar pavilions surrounded by raked gravel gardens, moss-covered stones, and tranquil koi ponds steeped in centuries of tradition.",
+      "The high-altitude Tsomoriri Lake surrounded by the Ladakh mountains.",
     image: "images/hero5.jpg",
     fallback: "images/hero5.jpg",
   },

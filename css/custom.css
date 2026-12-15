@@ -2986,11 +2986,166 @@ h2 {
   color: #111c17;
 }
 
+.trek-accordion .trek-details-scroll {
+  max-height: 220px;
+  margin-top: 1.25rem;
+  padding: 1.1rem 1.25rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border: 1px solid rgba(var(--color-green-rgb), 0.22);
+  border-radius: 10px;
+  background-color: #f8fbf9;
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-green) rgba(var(--color-green-rgb), 0.12);
+}
+
+.trek-accordion .trek-details-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+
+.trek-accordion .trek-details-scroll::-webkit-scrollbar-track {
+  border-radius: 999px;
+  background: rgba(var(--color-green-rgb), 0.12);
+}
+
+.trek-accordion .trek-details-scroll::-webkit-scrollbar-thumb {
+  border: 2px solid #f8fbf9;
+  border-radius: 999px;
+  background: var(--color-green);
+}
+
+.trek-accordion .trek-details-scroll h4 {
+  margin: 1.1rem 0 0.65rem;
+  color: var(--color-green);
+  font-family: "Montserrat", sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.trek-accordion .trek-details-scroll h4:first-child {
+  margin-top: 0;
+}
+
+.trek-accordion .trek-details-scroll p {
+  margin: 0 0 0.75rem;
+  color: #293a32;
+  font-size: 0.92rem;
+  line-height: 1.68;
+}
+
+.trek-accordion .trek-details-list,
+.trek-accordion .trek-menu-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.trek-accordion .trek-details-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 1.25rem;
+  row-gap: 0.42rem;
+}
+
+.trek-accordion .trek-details-list li,
+.trek-accordion .trek-menu-list li {
+  position: relative;
+  padding-left: 1.1rem;
+  margin-bottom: 0.42rem;
+  color: #293a32;
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+.trek-accordion .trek-details-list li::before,
+.trek-accordion .trek-menu-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.52em;
+  width: 7px;
+  height: 7px;
+  border: 2px solid var(--color-green);
+  border-radius: 50%;
+  background: #ffffff;
+}
+
 .trek-accordion .accordion-note-text {
   margin: 0;
   font-size: 0.96rem;
   line-height: 1.7;
   color: #293a32;
+}
+
+.trek-accordion .trek-review-scroll {
+  max-height: 360px;
+  padding: 0.25rem 1.25rem 0.25rem 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-green) rgba(var(--color-green-rgb), 0.12);
+}
+
+.trek-accordion .trek-review-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+
+.trek-accordion .trek-review-scroll::-webkit-scrollbar-track {
+  border-radius: 999px;
+  background: rgba(var(--color-green-rgb), 0.12);
+}
+
+.trek-accordion .trek-review-scroll::-webkit-scrollbar-thumb {
+  border: 2px solid #ffffff;
+  border-radius: 999px;
+  background: var(--color-green);
+}
+
+.trek-accordion .trek-review-item {
+  padding: 1rem 0;
+  border-bottom: 1px solid rgba(var(--color-green-rgb), 0.16);
+}
+
+.trek-accordion .trek-review-item:first-child {
+  padding-top: 0;
+}
+
+.trek-accordion .trek-review-item:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.trek-accordion .trek-review-item h4 {
+  margin: 0 0 0.65rem;
+  color: var(--color-green);
+  font-family: "Montserrat", sans-serif;
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+.trek-accordion .trek-review-item h4 span {
+  display: block;
+  margin-top: 0.15rem;
+  color: #64748b;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.trek-accordion .trek-review-item p {
+  margin: 0 0 0.75rem;
+  color: #293a32;
+  font-size: 0.92rem;
+  line-height: 1.68;
+}
+
+.trek-accordion .trek-review-item p:last-child {
+  margin-bottom: 0;
+}
+
+.trek-accordion .trek-review-item .trek-review-quote {
+  color: #111c17;
+  font-weight: 700;
+  font-style: italic;
 }
 /* Full-width atmospheric Ladakh mountain banner */
 .trek-highlights-banner {
@@ -4098,19 +4253,40 @@ h2 {
 }
 
 .faq-section .faq-answer-body {
-  padding: 0.95rem 1.45rem 1.35rem 4.35rem;
+  padding: 0.95rem 1.45rem 1.35rem 2.35rem;
   border-top: 1px solid rgba(var(--color-green-rgb), 0.14);
   font-size: clamp(0.94rem, 1.35vw, 1.02rem);
   line-height: 1.72;
   color: #334155;
 }
 
-.faq-section .faq-answer-body p {
-  margin: 0 0 0.55rem;
+.faq-section .faq-answer-body ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
-.faq-section .faq-answer-body p:last-child {
+.faq-section .faq-answer-body li {
+  position: relative;
+  margin: 0 0 0.55rem;
+  padding-left: 1.25rem;
+}
+
+.faq-section .faq-answer-body li:last-child {
   margin-bottom: 0;
+}
+
+.faq-section .faq-answer-body li::before {
+  content: "";
+  position: absolute;
+  top: 0.58em;
+  left: 0;
+  width: 8px;
+  height: 8px;
+  border: 2px solid var(--color-green);
+  border-radius: 50%;
+  background-color: rgba(var(--color-green-rgb), 0.12);
+  box-shadow: 0 0 0 3px rgba(var(--color-green-rgb), 0.08);
 }
 
 .cta-contact-section {
@@ -4616,6 +4792,10 @@ h2 {
 }
 
 @media (max-width: 576px) {
+  .trek-accordion .trek-details-list {
+    grid-template-columns: 1fr;
+  }
+
   .inner-home-slider .custom-slick-arrow {
     width: 30px;
     height: 30px;
