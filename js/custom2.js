@@ -187,25 +187,33 @@
       prevBtn,
       nextBtn,
       routeMapImg,
-      elevationProfileImg,
     ];
     if (requiredElements.some((element) => !element)) return;
 
-    const mapItems = [
-      {
-        title: "Markha Valley Trek Route Map",
-        caption:
-          "Topographic circuit from Leh & Spituk across Ganda La (4961m), Skiu, Markha, Nimaling, and Kongmaru La (5260m) to Hemis.",
-        getSrc: () => routeMapImg.currentSrc || routeMapImg.src,
-      },
-      {
-        title: "Daily Altitude & Distance Profile",
-        caption:
-          "Day 1 to Day 8 elevation progression (3,188m to 5,260m) over 113 km total trekking distance.",
+    const mapItems = Array.from(mapCards).map((card, index) => {
+      const staticTitle = card.getAttribute("data-lightbox-title");
+      const staticCaption = card.getAttribute("data-lightbox-caption");
+      const cardTitle = card
+        .querySelector(".map-card-title")
+        ?.textContent.replace(/\s+/g, " ")
+        .trim();
+      const cardMeta = card
+        .querySelector(".map-card-meta")
+        ?.textContent.replace(/\s+/g, " ")
+        .trim();
+      const cardImg = card.querySelector(".map-img");
+      const fallbackImg = index === 0 ? routeMapImg : elevationProfileImg;
+
+      return {
+        title: staticTitle ?? cardTitle ?? cardImg?.alt ?? "Trek Route Map",
+        caption: staticCaption ?? cardMeta ?? "",
         getSrc: () =>
-          elevationProfileImg.currentSrc || elevationProfileImg.src,
-      },
-    ];
+          cardImg?.currentSrc ||
+          cardImg?.src ||
+          fallbackImg.currentSrc ||
+          fallbackImg.src,
+      };
+    });
 
     let currentIndex = 0;
     let isZoomed = false;
