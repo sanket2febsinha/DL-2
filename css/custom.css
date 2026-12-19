@@ -1163,6 +1163,88 @@ h2 {
     transform 0.3s ease,
     background 0.3s ease;
 }
+.festival-box {
+  position: relative;
+  background-color: #ffffff;
+  border: 1px solid rgba(var(--color-green-rgb), 0.22);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(var(--color-green-rgb), 0.06);
+}
+
+.festival-box-top-border {
+  height: 4px;
+  background-color: #7c9e86;
+}
+
+.festival-table {
+  margin-bottom: 0;
+  min-width: 680px;
+  vertical-align: middle;
+}
+
+.festival-table thead th {
+  background-color: #fafafa;
+  color: #7c9e86;
+
+  font-weight: 400;
+  font-size: 1.05rem;
+  padding: 1.1rem 1.25rem;
+  border-bottom: 2px solid #7c9e86;
+  white-space: nowrap;
+}
+
+.festival-table thead th i {
+  color: #7c9e86;
+  margin-right: 7px;
+}
+
+.festival-table tbody td {
+  padding: 0.9rem 1.25rem;
+  border-color: #e5e7eb;
+  color: #111827;
+  font-size: 0.95rem;
+}
+
+.festival-table tbody tr:nth-child(even) {
+  background-color: #f9fbfa;
+}
+
+.festival-table tbody tr:hover {
+  background-color: rgba(124, 158, 134, 0.12);
+}
+
+.festival-title-cell {
+  font-weight: 600;
+  color: #111827;
+}
+
+.festival-title-icon {
+  color: #7c9e86;
+  margin-right: 8px;
+  font-size: 0.85rem;
+}
+
+.festival-location-cell {
+  color: #374151;
+}
+
+.festival-location-icon {
+  color: #7c9e86;
+  margin-right: 7px;
+  font-size: 0.88rem;
+}
+
+.festival-date-cell {
+  color: #111827;
+  white-space: nowrap;
+}
+
+.festival-date-2026 {
+  color: #111827;
+  font-weight: 600;
+  white-space: nowrap;
+}
 
 .trek-card {
   display: flex;
@@ -2880,8 +2962,8 @@ h2 {
   text-align: left;
   font-family: "Montserrat", sans-serif;
   font-weight: 700;
-  font-size: clamp(0.92rem, 1.15vw, 1.02rem);
-  letter-spacing: 0.03em;
+  font-size: clamp(0.92rem, 1.15vw, 1rem);
+
   cursor: pointer;
   transition:
     background-color 0.28s ease,
