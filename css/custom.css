@@ -2664,6 +2664,30 @@ h2 {
   margin-top: -30px;
   margin-bottom: 50px;
 }
+
+.snow-leopard-overview-list {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 1.25rem 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.snow-leopard-overview-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  color: #374151;
+  line-height: 1.65;
+}
+
+.snow-leopard-overview-list .fa-check {
+  flex: 0 0 auto;
+  margin-top: 0.35em;
+  color: var(--color-green);
+}
+
 .heading-wrapper {
   display: flex;
   align-items: stretch;
@@ -2923,7 +2947,131 @@ h2 {
   margin: 0;
 }
 
+.snow-leopard-section-intro {
+  max-width: 1100px;
+  margin: 0 0 1.25rem;
+  color: #334155;
+  font-size: 1.02rem;
+  line-height: 1.7;
+}
+
+.snow-leopard-package-grid,
+.snow-leopard-packing-grid,
+.snow-leopard-why-grid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.snow-leopard-package-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-bottom: 2.25rem;
+}
+
+.snow-leopard-packing-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-bottom: 2.25rem;
+}
+
+.snow-leopard-why-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.snow-leopard-content-card {
+  padding: 1.4rem;
+  background-color: #ffffff;
+  border: 1px solid rgba(var(--color-green-rgb), 0.18);
+  border-radius: 14px;
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.03);
+}
+
+.snow-leopard-content-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  margin: 0 0 1rem;
+  color: #0f172a;
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.08rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.snow-leopard-content-heading i {
+  flex: 0 0 auto;
+  margin-top: 0.15rem;
+  color: var(--color-green);
+}
+
+.snow-leopard-icon-list {
+  display: grid;
+  gap: 0.62rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.snow-leopard-icon-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  color: #374151;
+  line-height: 1.58;
+}
+
+.snow-leopard-icon-list li i {
+  flex: 0 0 auto;
+  margin-top: 0.28rem;
+  color: var(--color-green);
+}
+
+.snow-leopard-icon-list.exclusions li i {
+  color: #dc2626;
+}
+
+.snow-leopard-subsection-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 2.1rem 0 0.85rem;
+  color: #0f172a;
+}
+
+.snow-leopard-subsection-heading > i {
+  color: var(--color-green);
+  font-size: 1.25rem;
+}
+
+.snow-leopard-subsection-heading h3 {
+  margin: 0;
+  font-family: "Montserrat", sans-serif;
+  font-size: clamp(1.15rem, 2vw, 1.45rem);
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.snow-leopard-why-grid .why-feature-card {
+  height: 100%;
+}
+
+.snow-leopard-why-grid .why-feature-card + .why-feature-card {
+  margin-top: 0;
+}
+
 /* Mobile responsiveness */
+
+@media (max-width: 991.98px) {
+  .snow-leopard-packing-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767.98px) {
+  .snow-leopard-package-grid,
+  .snow-leopard-packing-grid,
+  .snow-leopard-why-grid {
+    grid-template-columns: 1fr;
+  }
+}
 
 /* Right Column: Single-Open Custom Accordion */
 .trek-accordion {
@@ -3130,6 +3278,12 @@ h2 {
   row-gap: 0.42rem;
 }
 
+.trek-accordion .trek-details-list.one-col {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  column-gap: 0rem;
+  row-gap: 0rem;
+}
+
 .trek-accordion .trek-details-list li,
 .trek-accordion .trek-menu-list li {
   position: relative;
@@ -3198,7 +3352,7 @@ h2 {
   padding-bottom: 0;
 }
 
-.trek-accordion .trek-review-item h4 {
+.trek-accordion h4 {
   margin: 0 0 0.65rem;
   color: var(--color-green);
   font-family: "Montserrat", sans-serif;
@@ -3206,7 +3360,7 @@ h2 {
   line-height: 1.45;
 }
 
-.trek-accordion .trek-review-item h4 span {
+.trek-accordion h4 span {
   display: block;
   margin-top: 0.15rem;
   color: #64748b;
@@ -3380,7 +3534,9 @@ h2 {
   padding: 0.5rem;
   margin-bottom: 1.5rem;
 }
-
+.itinerary-section .route-tabs-bar.two-tabs {
+  grid-template-columns: repeat(2, 1fr);
+}
 /* Shared Route Button Base (Desktop Tab & Mobile Accordion Trigger) */
 .itinerary-section .route-tab-btn,
 .itinerary-section .mobile-accordion-trigger {
