@@ -5449,3 +5449,189 @@ h2 {
   justify-content: center;
   font-size: 0.95rem;
 }
+/* Section Wrapper */
+.contact-person-section {
+  font-family: "Fira Sans", sans-serif;
+  color: #212529;
+  padding: 60px 0;
+  background-color: #ffffff;
+}
+
+/* Outer Split Container */
+.contact-person-section .contact-split-shell {
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(33, 37, 41, 0.08);
+  box-shadow: 0 16px 40px rgba(33, 37, 41, 0.08);
+  background-color: #ffffff;
+}
+
+/* Left Branded Dark Panel */
+.contact-person-section .contact-left-panel {
+  background-color: #212529;
+  color: #ffffff;
+  padding: 44px 36px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-person-section .contact-left-panel::after {
+  content: "";
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background-color: rgba(124, 158, 134, 0.14);
+  bottom: -60px;
+  right: -60px;
+  pointer-events: none;
+}
+
+.contact-person-section .contact-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #7c9e86;
+  margin-bottom: 14px;
+}
+
+.contact-person-section .contact-panel-title {
+  font-size: clamp(1.6rem, 2.5vw, 2.1rem);
+  font-weight: 700;
+  line-height: 1.25;
+  color: #ffffff;
+  margin-bottom: 14px;
+}
+
+.contact-person-section .contact-panel-title span {
+  color: #7c9e86;
+}
+
+.contact-person-section .contact-panel-desc {
+  font-size: 0.94rem;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.75);
+  margin-bottom: 28px;
+}
+
+.contact-person-section .contact-quick-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #7c9e86;
+  color: #ffffff;
+  font-size: 0.88rem;
+  font-weight: 600;
+  padding: 11px 22px;
+  border-radius: 50px;
+  text-decoration: none;
+  transition:
+    background-color 0.25s ease,
+    transform 0.25s ease;
+  position: relative;
+  z-index: 1;
+}
+
+.contact-person-section .contact-quick-btn:hover {
+  background-color: #6b8c75;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* Right Details Panel */
+.contact-person-section .contact-right-panel {
+  padding: 36px 40px;
+  background-color: #ffffff;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Horizontal Row Card */
+.contact-person-section .contact-row-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 18px 20px;
+  border-radius: 12px;
+  background-color: #f8f9fa;
+  border-left: 3px solid #7c9e86;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.contact-person-section .contact-row-item:hover {
+  transform: translateX(4px);
+  box-shadow: 0 8px 20px rgba(33, 37, 41, 0.06);
+}
+
+.contact-person-section .contact-row-icon {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  border-radius: 10px;
+  background-color: rgba(124, 158, 134, 0.15);
+  color: #7c9e86;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+}
+
+.contact-person-section .contact-row-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #7c9e86;
+  margin-bottom: 4px;
+}
+
+.contact-person-section .contact-row-text {
+  font-size: 0.96rem;
+  font-weight: 500;
+  color: #212529;
+  margin-bottom: 2px;
+  line-height: 1.55;
+}
+
+.contact-person-section .contact-link-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+
+.contact-person-section .contact-link-group a {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #212529;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.contact-person-section .contact-link-group a:hover {
+  color: #7c9e86;
+  text-decoration: underline;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 767.98px) {
+  .contact-person-section .contact-left-panel {
+    padding: 32px 24px;
+  }
+
+  .contact-person-section .contact-right-panel {
+    padding: 28px 20px;
+  }
+}
