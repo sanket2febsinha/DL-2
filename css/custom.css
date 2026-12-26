@@ -3831,6 +3831,61 @@ h2 {
   color: #374151;
 }
 
+.itinerary-section .timeline-contact-actions {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.55rem;
+  vertical-align: middle;
+}
+
+.itinerary-section .timeline-contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 38px;
+  padding: 0.5rem 0.85rem;
+  border: 1px solid rgba(var(--color-green-rgb), 0.28);
+  border-radius: 999px;
+  background: rgba(var(--color-green-rgb), 0.06);
+  color: #526d5b;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.itinerary-section .timeline-contact-link i {
+  width: 16px;
+  color: var(--color-green);
+  text-align: center;
+}
+
+.itinerary-section .timeline-contact-link:hover,
+.itinerary-section .timeline-contact-link:focus-visible {
+  border-color: var(--color-green);
+  background: var(--color-green);
+  color: #ffffff;
+  transform: translateY(-1px);
+  text-decoration: none;
+}
+
+.itinerary-section .timeline-contact-link:hover i,
+.itinerary-section .timeline-contact-link:focus-visible i {
+  color: #ffffff;
+}
+
+.itinerary-section .timeline-contact-or {
+  color: #64748b;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
 /* Mobile Single-Open Accordion Mode (< 768px) */
 
 /* Full-width bottom feature card: A Typical Day of Trekking */
